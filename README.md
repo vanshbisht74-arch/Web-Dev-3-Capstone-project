@@ -1,8 +1,14 @@
+Name - Vansh Viraj Bisht
+Roll no. 2501010183
+Btech Cse Core 
+Section A
+
 # Forgotten Places
 
 > **Some places disappear. Their stories shouldn't.**
 
 A full-stack Web Development III capstone for discovering, documenting, reviewing and preserving forgotten, abandoned, historic and culturally significant places.
+
 
 ## A. Problem Statement
 
