@@ -1,0 +1,1 @@
+const r=require('express').Router();const c=require('../controllers/commentController');const {protect}=require('../middleware/auth');r.get('/:placeId/comments',c.list);r.post('/:placeId/comments',protect,c.create);r.delete('/comments/:id',protect,c.remove);module.exports=r;

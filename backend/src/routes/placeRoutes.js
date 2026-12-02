@@ -1,0 +1,2 @@
+const r=require('express').Router();const c=require('../controllers/placeController');const {protect,authorize}=require('../middleware/auth');
+r.get('/',c.list);r.get('/stats',protect,authorize('curator','admin'),c.stats);r.get('/:id',c.getOne);r.post('/',protect,authorize('contributor','curator','admin'),c.create);r.put('/:id',protect,c.update);r.delete('/:id',protect,c.remove);r.post('/:id/review',protect,authorize('curator','admin'),c.review);module.exports=r;
